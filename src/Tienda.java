@@ -2,7 +2,7 @@ public class Tienda {
     int stock = 10;
 
 
-    public void comprarProducto(int numero,int cantidad){
+    synchronized void comprarProducto(int numero,int cantidad){
         if (cantidad < stock){
             stock -= cantidad;
             System.out.println("Cliente "+numero+" compró "+cantidad+" productos");
